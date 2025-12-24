@@ -1,78 +1,80 @@
-# Fitness Trainer with Pose Estimation
+# Fitness Trainer – Pose Estimation AI Web App
 
-An AI-powered web application that tracks exercises using computer vision and provides real-time feedback.
+Fitness Trainer is an AI-powered exercise tracking web application that uses pose-estimation to detect workouts in real-time and provide form-based feedback. The application uses Flask + OpenCV + MediaPipe to detect human body joints, recognize exercise motions, and count repetitions automatically.
 
-## Features
+This repository contains my customized and extended implementation of the project originally open-sourced under MIT License by Yakup Zengin. I further worked on understanding the pose-tracking logic, experimenting with features, UI improvements and refining the exercise feedback workflow as part of my Computer Vision learning journey.
 
-- Real-time pose estimation using MediaPipe
-- Multiple exercise types: Squats, Push-ups, and Hammer Curls
-- Customizable sets and repetitions
-- Exercise form feedback
-- Progress tracking
-- Web interface for easy access
+---
 
-## Installation
+## 🚀 Features
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/yourusername/fitness-trainer-pose-estimation.git
-   cd fitness-trainer-pose-estimation
-   ```
+- Real-time webcam pose tracking  
+- Pose estimation using MediaPipe  
+- Detects Squats, Push-ups & Hammer Curls  
+- Custom sets & reps  
+- Automatic rep counting  
+- Basic form guidance  
+- Simple web UI  
 
-2. Install dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
+---
 
-3. Set up the static folder structure:
-   ```
-   mkdir -p static/images
-   ```
+## 🏗 Tech Stack
 
-4. Add exercise images to the static/images folder:
-   - squat.png
-   - push_up.png
-   - hammer_curl.png
+- Python  
+- Flask  
+- OpenCV  
+- MediaPipe  
+- HTML / CSS / JavaScript  
 
-## Usage
+---
 
-1. Start the Flask server:
-   ```
-   python app.py
-   ```
+## 📂 Project Structure
 
-2. Open a web browser and navigate to:
-   ```
-   http://127.0.0.1:5000
-   ```
+app.py → Main Flask backend  
+templates/ → UI pages  
+static/ → assets  
+pose_estimation/ → detection logic  
+exercises/ → workout modules  
+feedback/ → guidance logic  
+utils/ → helpers  
 
-3. Select an exercise type, set your desired number of repetitions and sets, then click "Start Workout"
+---
 
-4. Position yourself in front of your camera so that your full body is visible
+## 🔧 Installation & Setup
 
-5. Follow the on-screen guidance to perform the exercise correctly
+Clone repository  
+pip install -r requirements.txt  
 
-## Project Structure
+Run  
+python app.py  
 
-- `app.py` - Main Flask application
-- `templates/` - HTML templates
-- `static/` - CSS, JavaScript, and images
-- `pose_estimation/` - Pose estimation modules
-- `exercises/` - Exercise tracking classes
-- `feedback/` - User feedback modules
-- `utils/` - Helper functions and utilities
 
-## Technologies Used
 
-- Flask - Web framework
-- OpenCV - Computer vision
-- MediaPipe - Pose estimation
-- HTML/CSS/JavaScript - Frontend
+---
 
-## Contributing
+## 🎯 Learning Outcome
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+Through this project I learnt:
 
-## License
+✔ AI pose recognition  
+✔ Motion & angle-based rep detection  
+✔ Flask backend development  
+✔ Real-time camera streaming  
+✔ UI ↔ backend integration  
+✔ Working with open-source licensed projects  
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+---
+
+## 🙌 Credits & License
+
+Original project author: **Yakup Zengin (MIT License)**  
+This repository contains my enhancements & learning-based modifications.
+
+License: MIT (see LICENSE file)
+
+---
+
+## 👤 Developer  
+**Shravankumar Patil**  
+GitHub: github.com/shravansp007
+
